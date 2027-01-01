@@ -1,0 +1,2 @@
+# ragecoop-launcher
+Launcher updates
